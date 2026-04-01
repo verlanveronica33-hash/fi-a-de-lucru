@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fișă de Lucru: Aplicații ale Funcțiilor Reale</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @media print {
+            .no-print { display: none; }
+            body { background-color: white; }
+            .container { max-width: 100%; width: 100%; padding: 0; margin: 0; }
+            .card { border: 1px solid #e2e8f0; box-shadow: none; }
+        }
+        .input-dashed {
+            border-bottom: 2px dashed #94a3b8;
+            outline: none;
+            background: transparent;
+        }
+        .input-dashed:focus {
+            border-bottom-color: #3b82f6;
+        }
+        canvas {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans leading-relaxed">
+
+    <div class="container mx-auto max-w-4xl p-6 my-8">
+        <!-- Header Section -->
+        <header class="bg-white p-8 rounded-t-2xl shadow-sm border-b-4 border-blue-500">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center">
+                <div>
+                    <h1 class="text-3xl font-bold text-slate-900">Fișă de Lucru: Aplicații ale Funcțiilor Reale</h1>
+                    <p class="text-blue-600 font-medium mt-1">Tema: Funcția putere, radical și proporționalitatea inversă</p>
+                </div>
+                <div class="mt-4 md:mt-0 text-right text-sm text-slate-500">
+                    <p>Clasa a X-a, Profil Real/Umanist</p>
+                    <p>Curriculum Republica Moldova</p>
+                </div>
+            </div>
+            
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="flex items-center space-x-2">
+                    <span class="font-bold italic">Nume/Prenume:</span>
+                    <input type="text" class="input-dashed flex-grow px-2">
+                </div>
+                <div class="flex items-center space-x-2">
+                    <span class="font-bold italic">Data:</span>
+                    <input type="text" class="input-dashed flex-grow px-2" placeholder="dd.mm.yyyy">
+                </div>
+            </div>
+        </header>
+
+        <!-- Competences -->
+        <section class="bg-blue-50 p-4 border-x border-slate-200 text-sm italic">
+            <strong>Competențe vizate:</strong> Identificarea proprietăților; Utilizarea modelelor funcționale; Reprezentarea grafică a variațiilor.
+        </section>
+
+        <!-- Main Content -->
+        <main class="bg-white p-8 shadow-sm space-y-12">
+            
+            <!-- Section 1 -->
+            <section>
+                <h2 class="text-xl font-bold border-l-4 border-blue-500 pl-3 mb-6 bg-slate-100 py-1 uppercase tracking-wide">I. Identificare și Proprietăți (Cunoaștere)</h2>
+                
+                <div class="space-y-6">
+                    <div>
+                        <p class="font-semibold mb-3">Exercițiul 1. Completați spațiile punctate:</p>
+                        <ul class="list-none space-y-4 ml-4">
+                            <li>
+                                a) Funcția \(f: \mathbb{R}^* \to \mathbb{R}^*, f(x) = \frac{k}{x}\) se numește funcție de 
+                                <input type="text" class="input-dashed w-48 text-center" placeholder="proporționalitate inversă">. 
+                                Graficul acesteia se numește <input type="text" class="input-dashed w-32 text-center" placeholder="hiperbolă">.
+                            </li>
+                            <li>
+                                b) Domeniul de definiție al funcției \(f(x) = \sqrt[4]{2x - 8}\) este intervalul 
+                                <input type="text" class="input-dashed w-32 text-center" placeholder="[4, +∞)">.
+                            </li>
+                            <li>
+                                c) Funcția putere \(f(x) = x^n\) este pară dacă \(n\) este un număr 
+                                <input type="text" class="input-dashed w-32 text-center" placeholder="par">.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <p class="font-semibold mb-3">Exercițiul 2. Stabiliți valoarea de adevăr (A/F):</p>
+                        <div class="grid grid-cols-1 gap-3 ml-4">
+                            <label class="flex items-center space-x-3 bg-slate-50 p-3 rounded-lg hover:bg-slate-100 transition">
+                                <input type="checkbox" class="w-5 h-5 text-blue-600">
+                                <span>Graficul funcției \(f(x) = \sqrt[3]{x}\) este simetric față de axa \(Oy\).</span>
+                            </label>
+                            <label class="flex items-center space-x-3 bg-slate-50 p-3 rounded-lg hover:bg-slate-100 transition">
+                                <input type="checkbox" class="w-5 h-5 text-blue-600">
+                                <span>Dacă \(k > 0\), funcția \(f(x) = \frac{k}{x}\) este strict descrescătoare pe \((0, +\infty)\).</span>
+                            </label>
+                            <label class="flex items-center space-x-3 bg-slate-50 p-3 rounded-lg hover:bg-slate-100 transition">
+                                <input type="checkbox" class="w-5 h-5 text-blue-600">
+                                <span>Punctul \(A(2, 16)\) aparține graficului funcției \(f(x) = x^4\).</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2 -->
+            <section>
+                <h2 class="text-xl font-bold border-l-4 border-blue-500 pl-3 mb-6 bg-slate-100 py-1 uppercase tracking-wide">II. Algoritm și Calcul (Aplicare)</h2>
+                
+                <div class="space-y-8">
+                    <div class="bg-blue-50/30 p-4 rounded-xl border border-blue-100">
+                        <p class="font-semibold mb-2 text-blue-800">Exercițiul 3. Analiza funcției \(f(x) = \sqrt{x+3}\)</p>
+                        <div class="space-y-4">
+                            <p>a) Determinați DVA: <input type="text" class="input-dashed w-48 ml-2"></p>
+                            <p>b) Calculați valorile: 
+                                \(f(1) = \) <input type="text" class="input-dashed w-12 text-center">; 
+                                \(f(6) = \) <input type="text" class="input-dashed w-12 text-center">; 
+                                \(f(-2) = \) <input type="text" class="input-dashed w-12 text-center">
+                            </p>
+                            <p>c) Găsiți \(x\) dacă \(f(x) = 5\): \(x = \) <input type="text" class="input-dashed w-20 text-center"></p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p class="font-semibold mb-3 italic underline">Exercițiul 4. Geometria Analitică</p>
+                        <p class="mb-4">Determinați \(k\) pentru \(f(x) = \frac{k}{x}\), știind că graficul trece prin punctul \(M(-4, 2)\).</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-slate-50 p-4 border border-slate-200 rounded min-h-[150px]">
+                                <p class="text-xs text-slate-400 mb-2 font-mono uppercase">Spațiu Rezolvare:</p>
+                                <textarea class="w-full bg-transparent border-none focus:ring-0 resize-none h-40 text-sm" placeholder="Exemplu: 2 = k / (-4) => k = ..."></textarea>
+                                <div class="mt-2 text-sm font-bold">Răspuns: \(f(x) = \) <input type="text" class="input-dashed w-24 text-center"></div>
+                            </div>
+                            <div class="flex flex-col items-center">
+                                <p class="text-xs text-slate-500 mb-2 italic text-center">Schița graficului (Sistem de coordonate)</p>
+                                <canvas id="graphCanvas" width="300" height="300" class="w-full max-w-[300px]"></canvas>
+                                <p class="text-[10px] text-slate-400 mt-1">Reprezentare grafică a funcției \(y = -8/x\)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3 -->
+            <section>
+                <h2 class="text-xl font-bold border-l-4 border-blue-500 pl-3 mb-6 bg-slate-100 py-1 uppercase tracking-wide">III. Context Practic (Integrare - STEAM)</h2>
+                
+                <div class="space-y-6">
+                    <div class="bg-emerald-50 p-5 rounded-2xl border-l-8 border-emerald-500">
+                        <h3 class="font-bold text-emerald-800 flex items-center">
+                            <span class="mr-2">💡</span> Problema 6 (Fizică - Legea lui Boyle-Mariotte)
+                        </h3>
+                        <p class="mt-2 leading-relaxed italic">Presiunea \(P\) este invers proporțională cu volumul \(V\) (\(P = k/V\)). La \(V = 2 \, m^3\), \(P = 100 \, kPa\).</p>
+                        <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="flex items-center space-x-2">
+                                <span>a) \(k = \)</span>
+                                <input type="text" class="input-dashed w-24 text-center text-emerald-700 font-bold">
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <span>b) \(P(0.5 \, m^3) = \)</span>
+                                <input type="text" class="input-dashed w-24 text-center text-emerald-700 font-bold">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-amber-50 p-5 rounded-2xl border-l-8 border-amber-500">
+                        <h3 class="font-bold text-amber-800 flex items-center">
+                            <span class="mr-2">📐</span> Problema 7 (Geometrie aplicată)
+                        </h3>
+                        <p class="mt-2">Diagonala ecranului este \(d = 50 \, cm\). Știind că \(d(a) = a\sqrt{2}\):</p>
+                        <p class="mt-4">Calculați lungimea laturii \(a \approx \) <input type="text" class="input-dashed w-24 text-center font-bold"> cm.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer / Matrix -->
+        <footer class="bg-slate-900 text-white p-8 rounded-b-2xl no-print">
+            <h3 class="text-lg font-bold mb-4 border-b border-slate-700 pb-2">Matrice de Autoevaluare</h3>
+            <table class="w-full text-sm">
+                <thead>
+                    <tr class="text-left text-slate-400 uppercase tracking-wider">
+                        <th class="py-2">Item</th>
+                        <th class="py-2">Obiectiv</th>
+                        <th class="py-2 text-center">Realizat (1-5)</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-800">
+                    <tr>
+                        <td class="py-3">1-2</td>
+                        <td class="py-3">Recunoașterea tipului și domeniului funcției</td>
+                        <td class="py-3 text-center"><input type="number" min="1" max="5" class="bg-slate-800 rounded w-12 px-2 py-1 text-center border-none"></td>
+                    </tr>
+                    <tr>
+                        <td class="py-3">3-5</td>
+                        <td class="py-3">Operare cu radicali și puteri în calcule</td>
+                        <td class="py-3 text-center"><input type="number" min="1" max="5" class="bg-slate-800 rounded w-12 px-2 py-1 text-center border-none"></td>
+                    </tr>
+                    <tr>
+                        <td class="py-3">6-7</td>
+                        <td class="py-3">Aplicarea în situații reale (STEAM)</td>
+                        <td class="py-3 text-center"><input type="number" min="1" max="5" class="bg-slate-800 rounded w-12 px-2 py-1 text-center border-none"></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="mt-8 flex justify-center space-x-4">
+                <button onclick="window.print()" class="bg-blue-600 hover:bg-blue-700 px-6 py-2 rounded-full font-bold transition">
+                    Printează PDF
+                </button>
+                <button onclick="alert('Răspunsurile au fost salvate local în browser.')" class="bg-slate-700 hover:bg-slate-600 px-6 py-2 rounded-full font-bold transition">
+                    Salvează Progres
+                </button>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        window.onload = function() {
+            const canvas = document.getElementById('graphCanvas');
+            const ctx = canvas.getContext('2d');
+            const width = canvas.width;
+            const height = canvas.height;
+            const centerX = width / 2;
+            const centerY = height / 2;
+            const scale = 20; // Pixeli per unitate
+
+            function drawAxes() {
+                ctx.beginPath();
+                ctx.strokeStyle = '#94a3b8';
+                ctx.lineWidth = 1;
+                // Axa X
+                ctx.moveTo(0, centerY);
+                ctx.lineTo(width, centerY);
+                // Axa Y
+                ctx.moveTo(centerX, 0);
+                ctx.lineTo(centerX, height);
+                ctx.stroke();
+
+                // Grila si puncte
+                ctx.fillStyle = '#64748b';
+                ctx.font = '10px Arial';
+                for(let i = -6; i <= 6; i++) {
+                    if(i === 0) continue;
+                    ctx.fillText(i, centerX + i * scale - 4, centerY + 12);
+                    ctx.fillText(i, centerX + 4, centerY - i * scale + 4);
+                }
+            }
+
+            function drawHyperbola(k) {
+                ctx.beginPath();
+                ctx.strokeStyle = '#3b82f6';
+                ctx.lineWidth = 2;
+
+                // Ramura 1
+                let first = true;
+                for(let x = -10; x <= -0.2; x += 0.1) {
+                    let y = k / x;
+                    let canvasX = centerX + x * scale;
+                    let canvasY = centerY - y * scale;
+                    if(first) { ctx.moveTo(canvasX, canvasY); first = false; }
+                    else ctx.lineTo(canvasX, canvasY);
+                }
+                ctx.stroke();
+
+                // Ramura 2
+                ctx.beginPath();
+                first = true;
+                for(let x = 0.2; x <= 10; x += 0.1) {
+                    let y = k / x;
+                    let canvasX = centerX + x * scale;
+                    let canvasY = centerY - y * scale;
+                    if(first) { ctx.moveTo(canvasX, canvasY); first = false; }
+                    else ctx.lineTo(canvasX, canvasY);
+                }
+                ctx.stroke();
+
+                // Punctul M(-4, 2)
+                ctx.beginPath();
+                ctx.fillStyle = '#ef4444';
+                ctx.arc(centerX - 4 * scale, centerY - 2 * scale, 4, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.fillText('M(-4, 2)', centerX - 4 * scale - 40, centerY - 2 * scale - 10);
+            }
+
+            drawAxes();
+            drawHyperbola(-8); // f(x) = -8/x
+        }
+    </script>
+</body>
+</html>

@@ -3,72 +3,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proprietățile Triunghiului Echilateral - Clasa 7</title>
+    <title>Proprietățile Triunghiului Echilateral, Clasa 7, Curriculum RM</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/black.css">
+    <style>
+        body { font-family: 'Helvetica', 'Arial', sans-serif; }
+        .fragment { transition: opacity 0.5s; }
+        .slide { transition: transform 0.5s, opacity 0.5s; }
+        /* Custom CSS Theme */
+        h1, h2, h3 { color: #3b82f6; }
+        .important { color: #10b981; }
+    </style>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.js"></script>
     <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_HTML">
-    </script>
-    <style>
-        /* Custom styles can go here */
-        svg {
-            width: 100%;
-            height: auto;
-        }
-    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.0/es5/tex-mml-chtml.js"></script>
 </head>
 <body>
     <div class="reveal">
         <div class="slides">
             <section>
                 <h1>Proprietățile Triunghiului Echilateral</h1>
-                <h2>Clasa 7</h2>
-                <p>Curriculum Republica Moldova</p>
+                <h2>Clasa 7, Curriculum RM</h2>
             </section>
             <section>
-                <h2>Definiții</h2>
-                <p>Un triunghi echilateral are toate laturile de lungime egală.</p>
+                <h2>Definiție</h2>
+                <div>
+                    <svg width="200" height="200">
+                        <polygon points="100,10 40,190 160,190" style="fill:#3b82f6; stroke:#000; stroke-width:5"/>
+                        <text x="100" y="20" text-anchor="middle">Triunghi Echilateral</text>
+                        <text x="25" y="195" text-anchor="middle">a</text>
+                        <text x="100" y="195" text-anchor="middle">a</text>
+                        <text x="175" y="195" text-anchor="middle">a</text>
+                    </svg>
+                </div>
             </section>
             <section>
-                <h2>Formula înălțimii</h2>
-                <p>Inălțimea h a unui triunghi echilateral este dată de formula: <span class="math">h = \frac{a \sqrt{3}}{2}</span></p>
+                <h2>Proprietatea unghiurilor</h2>
+                <p>Toate unghiurile sunt de 60 de grade.</p>
+                <div>
+                    <!-- Animated angle markers can be created using SVG or CSS animations -->
+                    <svg width="200" height="200">
+                        <line x1="100" y1="100" x2="100" y2="0" style="stroke:#000; stroke-width:3;" />
+                        <line x1="100" y1="100" x2="0" y2="100" style="stroke:#000; stroke-width:3;" />
+                        <text x="110" y="10">60°</text>
+                        <text x="-10" y="110">60°</text>
+                        <text x="110" y="110">60°</text>
+                    </svg>
+                </div>
             </section>
             <section>
-                <h2>Formula ariei</h2>
-                <p>Aria A a unui triunghi echilateral se calculează cu: <span class="math">A = \frac{a^2 \sqrt{3}}{4}</span></p>
+                <h2>Simetria</h2>
+                <p>Există 3 axe de simetrie.</p>
+                <div> <!-- Visual lines example -->
+                    <svg width="200" height="200">
+                        <polygon points="100,10 40,190 160,190" style="fill:transparent; stroke:#3b82f6; stroke-width:3"/>
+                        <line x1="100" y1="10" x2="100" y2="190" style="stroke:#10b981; stroke-width:2;"/>
+                    </svg>
+                </div>
+            </section>
+            <section>
+                <h2>Linile speciale coincid</h2>
+                <p>Mediana, bisectoarea și înălțimea coincid.</p>
+            </section>
+            <section>
+                <h2>Formulele pentru înălțime</h2>
+                <p>h = a√3/2</p>
+                <p>
+                    Se demonstrează folosind teorema lui Pitagora:
+                    <mathjax>{ h = a \sqrt{3}/2 }</mathjax>
+                </p>
+            </section>
+            <section>
+                <h2>Formulele pentru arie</h2>
+                <p>A = a²√3/4</p>
+                <p>Exemplu numeric.</p>
             </section>
             <section>
                 <h2>Perimetrul</h2>
-                <p>Perimetrul P se calculează astfel: <span class="math">P = 3a</span></p>
+                <p>P = 3a</p>
+                <table>
+                    <tr><th>a (cm)</th><th>P (cm)</th></tr>
+                    <tr><td>6</td><td>18</td></tr>
+                    <tr><td>10</td><td>30</td></tr>
+                </table>
             </section>
             <section>
-                <h2>Aplicații practice</h2>
-                <p>Triunghiurile echilaterale sunt utilizate în arhitectură și design.</p>
+                <h2>Aplicații STEAM</h2>
+                <ul>
+                    <li>Structuri de fagure (albine)</li>
+                    <li>Acoperișuri turn Eiffel</li>
+                    <li>Semne rutiere</li>
+                    <li>Logo-uri</li>
+                    <li>Structuri mecanice</li>
+                </ul>
             </section>
             <section>
-                <h2>Probleme rezolvate</h2>
-                <p>Exemplu: Dacă latura triunghiului este 6 cm, atunci aria este: <span class="math">A = \frac{6^2 \sqrt{3}}{4} = 9\sqrt{3} \approx 15.59 cm^2</span></p>
+                <h2>Două probleme rezolvate</h2>
+                <p>Problemă 1: a=6cm, găsiți P, h, A.</p>
+                <p>Problemă 2: A=16√3, găsiți a.</p>
             </section>
             <section>
-                <h2>Demonstrarea formulei pentru înălțime</h2>
-                <p>Se consideră un triunghi echilateral ABC. Se trasa înălțimea AD din vârful A la baza BC.</p>
-                <svg><!-- Diagram with height demonstration should go here --></svg>
-            </section>
-            <section>
-                <h2>Demonstrarea formulei pentru arie</h2>
-                <p>Se construiește un triunghi dreptunghic cu înălțimea și baza. Astfel se demonstrează formula ariei.</p>
-                <svg><!-- Diagram for area demonstration should go here --></svg>
-            </section>
-            <section>
-                <h2>Concluzii</h2>
-                <p>Triunghiul echilateral are proprietăți unice ce îl fac important în geometrie și aplicațiile sale.</p>
+                <h2>Sumar</h2>
+                <table>
+                    <tr><th>Proprietate</th><th>Formulă</th></tr>
+                    <tr><td>Perimetru</td><td>3a</td></tr>
+                    <tr><td>Arie</td><td>a²√3/4</td></tr>
+                    <tr><td>Înălțime</td><td>a√3/2</td></tr>
+                </table>
             </section>
         </div>
     </div>
     <script>
         Reveal.initialize({
-            hash: true
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'fade',
+            slideNumber: true,
+            defaultTiming: 1000
         });
     </script>
 </body>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <title>Interactive Infographic on Vector Operations</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f4; }
+        .header { text-align: center; }
+        .vector { stroke-width: 2; }
+        .red { stroke: red; }
+        .blue { stroke: blue; }
+        .green { stroke: green; }
+        #vector-animation { width: 100%; height: 400px; border: 1px solid #ccc; overflow: hidden; }
+        .slider { margin: 20px 0; width: 100%; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Interactive Infographic on Vector Operations</h1>
+        <p>A comprehensive guide for 8th grade students on vector operations.</p>
+    </div>
+    <div id="vector-animation">
+        <svg id="vectorSVG" viewBox="0 0 500 500">
+            <line class="vector red" id="vecA" x1="100" y1="400" x2="300" y2="200" />
+            <line class="vector blue" id="vecB" x1="100" y1="400" x2="250" y2="100" />
+            <line class="vector green" id="resultVec" x1="300" y1="200" x2="250" y2="100" style="display: none;" />
+        </svg>
+    </div>
+    <div>
+        <label for="sliderA">Adjust Vector A Length:</label>
+        <input type="range" id="sliderA" class="slider" min="100" max="300" value="200">
+    </div>
+    <div>
+        <label for="sliderB">Adjust Vector B Length:</label>
+        <input type="range" id="sliderB" class="slider" min="100" max="300" value="200">
+    </div>
+    <h2>Triangle Rule</h2>
+    <p>To find the resultant vector using the triangle rule, you can adjust the lengths of vectors A and B.</p>
+    <h2>Parallelogram Rule</h2>
+    <p>The parallelogram rule states that if two vectors are represented as two adjacent sides of a parallelogram, the resultant vector can be found by drawing the diagonal.</p>
+    <h2>Vector Subtraction</h2>
+    <p>Vector subtraction can be visualized by reversing the direction of vector B and adding it to vector A.</p>
+    <script>
+        const sliderA = document.getElementById('sliderA');
+        const sliderB = document.getElementById('sliderB');
+        const vecA = document.getElementById('vecA');
+        const vecB = document.getElementById('vecB');
+        const resultVec = document.getElementById('resultVec');
+
+        sliderA.oninput = function() {
+            const lengthA = this.value;
+            vecA.setAttribute('x2', parseInt(vecA.getAttribute('x1')) + lengthA);
+            updateResultVector();
+        };
+
+        sliderB.oninput = function() {
+            const lengthB = this.value;
+            vecB.setAttribute('x2', parseInt(vecB.getAttribute('x1')) + lengthB);
+            updateResultVector();
+        };
+
+        function updateResultVector() {
+            const xA = parseInt(vecA.getAttribute('x2'));
+            const yA = parseInt(vecA.getAttribute('y2'));
+            const xB = parseInt(vecB.getAttribute('x2'));
+            const yB = parseInt(vecB.getAttribute('y2'));
+
+            resultVec.setAttribute('x1', xA);
+            resultVec.setAttribute('y1', yA);
+            resultVec.setAttribute('x2', xB);
+            resultVec.setAttribute('y2', yB);
+            resultVec.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
